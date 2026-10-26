@@ -11,64 +11,64 @@
   
     <text x="20" y="65" class="label">Jupyter Notebook</text>
     <rect x="150" y="54" width="210" height="10" rx="5" class="track" />
-    <rect x="150" y="54" width="73.20001045419104" height="10" rx="5" fill="#8da0cb">
-      <animate attributeName="width" from="0" to="73.20001045419104" dur="0.8s" fill="freeze" />
+    <rect x="150" y="54" width="86.34787512471623" height="10" rx="5" fill="#8da0cb">
+      <animate attributeName="width" from="0" to="86.34787512471623" dur="0.8s" fill="freeze" />
     </rect>
-    <text x="370" y="65" class="pct">34.9%</text>
+    <text x="370" y="65" class="pct">41.1%</text>
 
     <text x="20" y="97" class="label">Svelte</text>
     <rect x="150" y="86" width="210" height="10" rx="5" class="track" />
-    <rect x="150" y="86" width="33.33373698126522" height="10" rx="5" fill="#ff3e00">
-      <animate attributeName="width" from="0" to="33.33373698126522" dur="0.8s" fill="freeze" />
+    <rect x="150" y="86" width="29.11957765054799" height="10" rx="5" fill="#ff3e00">
+      <animate attributeName="width" from="0" to="29.11957765054799" dur="0.8s" fill="freeze" />
     </rect>
-    <text x="370" y="97" class="pct">15.9%</text>
+    <text x="370" y="97" class="pct">13.9%</text>
 
-    <text x="20" y="129" class="label">JavaScript</text>
+    <text x="20" y="129" class="label">HTML</text>
     <rect x="150" y="118" width="210" height="10" rx="5" class="track" />
-    <rect x="150" y="118" width="27.694171352903" height="10" rx="5" fill="#f1e05a">
-      <animate attributeName="width" from="0" to="27.694171352903" dur="0.8s" fill="freeze" />
+    <rect x="150" y="118" width="28.059335623063618" height="10" rx="5" fill="#e34c26">
+      <animate attributeName="width" from="0" to="28.059335623063618" dur="0.8s" fill="freeze" />
     </rect>
-    <text x="370" y="129" class="pct">13.2%</text>
+    <text x="370" y="129" class="pct">13.4%</text>
 
-    <text x="20" y="161" class="label">HTML</text>
+    <text x="20" y="161" class="label">JavaScript</text>
     <rect x="150" y="150" width="210" height="10" rx="5" class="track" />
-    <rect x="150" y="150" width="27.373097010536956" height="10" rx="5" fill="#e34c26">
-      <animate attributeName="width" from="0" to="27.373097010536956" dur="0.8s" fill="freeze" />
+    <rect x="150" y="150" width="24.192984231911677" height="10" rx="5" fill="#f1e05a">
+      <animate attributeName="width" from="0" to="24.192984231911677" dur="0.8s" fill="freeze" />
     </rect>
-    <text x="370" y="161" class="pct">13.0%</text>
+    <text x="370" y="161" class="pct">11.5%</text>
 
     <text x="20" y="193" class="label">Rust</text>
     <rect x="150" y="182" width="210" height="10" rx="5" class="track" />
-    <rect x="150" y="182" width="20.657246278961377" height="10" rx="5" fill="#dea584">
-      <animate attributeName="width" from="0" to="20.657246278961377" dur="0.8s" fill="freeze" />
+    <rect x="150" y="182" width="18.045690088836764" height="10" rx="5" fill="#dea584">
+      <animate attributeName="width" from="0" to="18.045690088836764" dur="0.8s" fill="freeze" />
     </rect>
-    <text x="370" y="193" class="pct">9.8%</text>
+    <text x="370" y="193" class="pct">8.6%</text>
 
     <text x="20" y="225" class="label">Swift</text>
     <rect x="150" y="214" width="210" height="10" rx="5" class="track" />
-    <rect x="150" y="214" width="20.52223040165873" height="10" rx="5" fill="#F05138">
-      <animate attributeName="width" from="0" to="20.52223040165873" dur="0.8s" fill="freeze" />
+    <rect x="150" y="214" width="17.927743357410254" height="10" rx="5" fill="#F05138">
+      <animate attributeName="width" from="0" to="17.927743357410254" dur="0.8s" fill="freeze" />
     </rect>
-    <text x="370" y="225" class="pct">9.8%</text>
+    <text x="370" y="225" class="pct">8.5%</text>
 
     <text x="20" y="257" class="label">CSS</text>
     <rect x="150" y="246" width="210" height="10" rx="5" class="track" />
-    <rect x="150" y="246" width="2.095856220025874" height="10" rx="5" fill="#563d7c">
-      <animate attributeName="width" from="0" to="2.095856220025874" dur="0.8s" fill="freeze" />
+    <rect x="150" y="246" width="2" height="10" rx="5" fill="#563d7c">
+      <animate attributeName="width" from="0" to="2" dur="0.8s" fill="freeze" />
     </rect>
-    <text x="370" y="257" class="pct">1.0%</text>
+    <text x="370" y="257" class="pct">0.9%</text>
 
     <text x="20" y="289" class="label">Python</text>
     <rect x="150" y="278" width="210" height="10" rx="5" class="track" />
     <rect x="150" y="278" width="2" height="10" rx="5" fill="#3572A5">
       <animate attributeName="width" from="0" to="2" dur="0.8s" fill="freeze" />
     </rect>
-    <text x="370" y="289" class="pct">0.9%</text>
+    <text x="370" y="289" class="pct">0.8%</text>
 
     <text x="20" y="321" class="label">Other</text>
     <rect x="150" y="310" width="210" height="10" rx="5" class="track" />
-    <rect x="150" y="310" width="3.2952655582320216" height="10" rx="5" fill="#8b949e">
-      <animate attributeName="width" from="0" to="3.2952655582320216" dur="0.8s" fill="freeze" />
+    <rect x="150" y="310" width="2.8786673800193765" height="10" rx="5" fill="#8b949e">
+      <animate attributeName="width" from="0" to="2.8786673800193765" dur="0.8s" fill="freeze" />
     </rect>
-    <text x="370" y="321" class="pct">1.6%</text>
+    <text x="370" y="321" class="pct">1.4%</text>
 </svg>
